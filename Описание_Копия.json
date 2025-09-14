@@ -1,0 +1,87 @@
+{
+    "c2array": true,
+    "size": [
+        1,
+        25,
+        1
+    ],
+    "data": [
+        [
+            [
+                "Increases energy gained per click"
+            ],
+            [
+                "You gain energy from killing enemies"
+            ],
+            [
+                "Defeated enemies drop energy orbs that can be collected"
+            ],
+            [
+                "Your maximum amount of health"
+            ],
+            [
+                "Attack power"
+            ],
+            [
+                "\"Saw Attack\": deals powerful damage and helps avoid enemies. To activate – Double-click on the ground. It also activates automatically when the character takes damage"
+            ],
+            [
+                "\"Weapon Upgrade\": unlocks new weapon tiers with stronger stats"
+            ],
+            [
+                "Adds bonus energy per click based on total kills"
+            ],
+            [
+                "Restores health when clicking. The bonus increases with each ability level"
+            ],
+            [
+                "Doubles the energy gained per click"
+            ],
+            [
+                "Enemies killed by \"Saw Attack\" drop more energy. The bonus increases with each ability level"
+            ],
+            [
+                "Boosts energy from kills with a bonus based on your Attack power"
+            ],
+            [
+                "Doubles the energy from kills"
+            ],
+            [
+                "Doubles the energy from orbs"
+            ],
+            [
+                "Adds a multiplier to energy from orbs, based on your MAX HP"
+            ],
+            [
+                "Creates a zone that pulls in orbs. The zone grows with each level"
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ]
+        ]
+    ]
+}
